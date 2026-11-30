@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محلل درجات الطلاب المتعثرين</title>
+
+<link rel="stylesheet" href="style.css">
+
+<div class="container">
+
+    <h1>محلل درجات الطلاب المتعثرين</h1>
+
+    <form id="studentForm">
+
+        <label>اسم الطالب</label>
+        <input type="text" id="studentName"
+               placeholder="أدخل اسم الطالب" required>
+
+        <label>رقم الطالب (ID)</label>
+        <input type="number" id="studentId"
+               placeholder="أدخل رقم الطالب" required>
+
+        <label>متوسط الدرجات (Average)</label>
+        <input type="number" id="average"
+               placeholder="أدخل متوسط الدرجات"
+               min="0" max="100" step="any" required>
+
+        <button type="submit">إضافة الطالب</button>
+
+    </form>
+
+    <h2>قائمة جميع الطلاب</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>اسم الطالب</th>
+                <th>رقم الطالب</th>
+                <th>المتوسط</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable"></tbody>
+    </table>
+
+    <h2>الطلاب المتعثرين</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>اسم الطالب</th>
+                <th>رقم الطالب</th>
+                <th>المتوسط القديم</th>
+                <th>المتوسط الجديد</th>
+            </tr>
+        </thead>
+
+        <tbody id="failedTable"></tbody>
+    </table>
+
+</div>
+
+
+</head>
+<body>
+  <script src="script.js"></script>  
+</body>
+</html>
